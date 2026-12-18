@@ -1,0 +1,17 @@
+{
+  "name": "prj-risk-register-mitigation-plan",
+  "displayName": "Maintaining Proactive Project Risk Registers and Contingency Plans (Quản lý sổ đăng ký rủi ro dự án và kế hoạch ứng phó chủ động)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-risk-register-mitigation-plan",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Maintaining Proactive Project Risk Registers and Contingency Plans | Quản lý sổ đăng ký rủi ro dự án và kế hoạch ứng phó chủ động - Xây dựng và duy trì Risk Register có cấu trúc",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-risk-register-mitigation-plan (Quản lý sổ đăng ký rủi ro dự án và kế hoạch ứng phó chủ động) to my current task",
+    "Validate inputs and checklist for prj-risk-register-mitigation-plan"
+  ]
+}
